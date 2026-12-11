@@ -5,13 +5,10 @@ cv:
   label: Research Associate · Scientific Machine Learning
   location: Newark, DE
   email: karth@udel.edu
-  phone: +1-267-299-9245
   website: https://khey17.github.io/portfolio/
   social_networks:
     - network: LinkedIn
       username: karthikheyaa
-    - network: GitHub
-      username: khey17
 
   sections:
     Education:
@@ -22,73 +19,95 @@ cv:
         start_date: 2024-08
         end_date: 2026-05
         highlights:
-          - "GPA 3.80/4.00. Coursework: Probability Theory & Applications, Mathematical Techniques for Data Science (Optimization), Applied Multivariate Statistics, Machine Learning, Algorithm Design & Analysis, Research Software Engineering"
+          - Aug 2024 – May 2026. GPA 3.80/4.00.
+          - "Coursework: Probability Theory & Applications, Mathematical Techniques for Data Science (Optimization), Applied Multivariate Statistics, Machine Learning, Algorithm Design & Analysis, and Research Software Engineering."
       - institution: Sathyabama Institute of Science & Technology
         area: Computer Science & Engineering
         degree: B.E.
         location: Chennai, India
         start_date: 2020-10
         end_date: 2024-05
+        highlights:
+          - Oct 2020 – May 2024. GPA 8.16/10.00.
+
+    Research Interests:
+      - bullet: Scientific machine learning (operator learning, physics informed neural networks, and equivariant neural networks), inverse problems, spectral methods, and computational optimal transport.
 
     Experience:
-      - company: University of Delaware — Department of Mathematical Sciences
+      - company: Department of Mathematical Sciences, University of Delaware
         position: Research Associate, Scientific Machine Learning
         location: Newark, DE
         start_date: 2026-06
         end_date: present
+        summary: "Jun 2026 – Present. Advisor: Dr. Ke Chen."
         highlights:
-          - "Authoring a paper on numerical Partial Differential Equation solvers that combine classical methods and neural networks to solve a nonlinear elliptic PDE on a large domain without linearizing the equation"
-          - "Built a Newton solver that generates synthetic training data by solving nonlinear PDE problems using chebyshev discretization to machine precision and produces reliable ground truth with quadratic error decay"
-          - "Trained a deep learning model to predict the solution field with a relative error of 0.8% on the high frequency variable co-efficient PDE test data"
-          - "Developed and modularized a reproducible and reusable research codebase using Git for version control to maintain the experiment tracking and comprehensive documentation"
+          - Authoring a paper on hybrid classical and neural solvers for nonlinear elliptic PDEs on large domains without linearization.
+          - Built a Chebyshev Newton solver that generates training data at machine precision with quadratic error decay.
+          - Trained a neural network to predict solution fields with 0.8% relative error on high frequency PDEs with variable coefficients.
+          - Developed a modular, reproducible research codebase with Git, experiment tracking, and documentation.
       - company: Best Egg, University of Delaware
         position: Software Engineer Intern
         location: Newark, DE
         start_date: 2026-01
         end_date: 2026-05
+        summary: "Jan 2026 – May 2026. Advisor: Mike Urban."
         highlights:
-          - "Contributed to a software system to process financial documents (bank statements, paystubs, tax), by encrypting personal information, and extracted income and balance data for bank review"
-          - "Built statistical and AI models to generate confidence scores with a 95% threshold to predict the loan approval for the customers"
-          - "Enforced safety protocols and guardrails to detect patterns for fradulent documents and to handle edge cases like incorrect or insufficient documents"
-          - "Deployed the system as 3 services on Google Cloud Run with CI/CD through GitHub Actions, and set up a Grafana dashboard to track elements like throughput, failures, and redaction counts"
-      - company: University of Delaware — Department of Mathematical Sciences
+          - Contributed to a system that encrypts personal information in financial documents and extracts income and balance data for bank review.
+          - Built statistical and AI models that use a 95% confidence threshold to predict loan approval.
+          - Enforced guardrails to detect fraudulent document patterns and handle incorrect or insufficient documents.
+          - Deployed three services to Google Cloud Run with GitHub Actions and set up a Grafana dashboard to track throughput, failures, and redactions.
+      - company: Department of Mathematical Sciences, University of Delaware
         position: Research Assistant, Scientific Machine Learning
         location: Newark, DE
         start_date: 2025-06
         end_date: 2026-06
+        summary: "Jun 2025 – Jun 2026. Advisor: Dr. Ke Chen."
         highlights:
-          - "Implemented a hierarchical linear partial differential equation (PDE) solver using spectral methods and Chebyshev discretization to efficiently compute large domains."
-          - "Validated the solver using the method of manufactured solutions across 6 PDE fields, achieving O(N log N) time complexity and near-zero spectral accuracy (machine precision)."
+          - Implemented a hierarchical linear PDE solver using spectral methods and Chebyshev discretization for large domains.
+          - Validated the solver with manufactured solutions for six PDE fields, achieving O(N log N) complexity and accuracy near machine precision.
       - company: Sathyabama Institute of Science & Technology
         position: Teaching Assistant, Machine Learning
         location: Chennai, India
         start_date: 2024-01
         end_date: 2024-04
+        summary: Jan 2024 – Apr 2024.
         highlights:
-          - "Graded assignments, homework; prepared lecture slides, supplementary notes for the undergraduate machine learning course"
-          - "Led review sessions on mathematics for machine learning, covering matrix algebra and multivariable calculus."
+          - Graded assignments and prepared lecture slides and supplementary notes for an undergraduate machine learning course.
+          - Led review sessions on matrix algebra and multivariable calculus.
       - company: Indian Institute of Technology, Hyderabad
         position: Research Intern, Computer Vision
         location: Hyderabad, India
         start_date: 2023-03
         end_date: 2023-06
+        summary: Mar 2023 – Jun 2023.
         highlights:
-          - "Case study applying supervised contrastive learning (Khosla et al., 2020) to facial expression recognition, comparing SupCon loss against a standard cross-entropy baseline in PyTorch with face detection and data augmentation."
-          - "Analyzed learned t-SNE embeddings with models producing accuracy of 80.7% and 79.4% respectively on imbalanced data"
-      - company: The University of Texas at Dallas
-        position: Summer Intern
-        location: Dallas, TX
-        start_date: 2022-06
-        end_date: 2022-07
+          - Compared supervised contrastive learning with a cross entropy baseline for facial expression recognition in PyTorch using face detection and data augmentation.
+          - Analyzed learned embeddings with t-SNE. The models reached 80.7% and 79.4% accuracy, respectively, on imbalanced data.
+
+    Projects:
+      - name: High Precision PINNs for Self Similar Blowup Profiles
+        url: https://khey17.github.io/portfolio/projects/burgers-pinns/
+        summary: "Oct 2026 – Present. Scientific Machine Learning course project, University of Delaware, Newark, DE. Advisor: Dr. Yixiang Deng."
         highlights:
-          - "Intensive summer program in machine learning and deep reinforcement learning: lectures, labs, and hands-on model building from first principles."
+          - Reproducing the method of Wang et al. (arXiv:2506.19243) for training physics informed neural networks on unbounded domains for the study of finite time blowup.
+          - Studying how the coordinate map and far field conditions, hard constraints, and the quasi Newton optimizer affect accuracy.
+          - Comparing KAN and Fourier features and investigating Chebyshev and residual adaptive sampling against an exact Burgers profile computed with a root solver.
+      - name: LLM Inference Benchmarking on NVIDIA DGX Spark
+        summary: "Jun 2026 – Jul 2026. DARSE Lab, University of Delaware, Newark, DE. Advisor: Dr. Sunita Chandrasekaran."
+        highlights:
+          - Benchmarked openly available language model weights on NVIDIA DGX Spark for a university AI assistant hosted on campus.
+          - Measured throughput and latency across configurations to evaluate hardware use and deployment tradeoffs.
+          - Narrowed 190 models to five and documented the results to guide deployment.
+
+    Publications & Manuscripts in Preparation:
+      - bullet: "Kurra, K., and Chen, K. *Neural surrogates for hierarchical solvers of nonlinear elliptic PDEs.* Working title. Manuscript in preparation."
 
     Skills:
       - name: Languages
         keywords:
           - Python
           - MATLAB
-          - R
+          - C++
           - SQL
           - Bash
           - LaTeX
@@ -97,7 +116,7 @@ cv:
           - PyTorch
           - NumPy/SciPy
           - Operator Learning
-          - Physics-Informed Neural Networks (PINNs)
+          - Physics Informed Neural Networks (PINNs)
       - name: Tools
         keywords:
           - Git
@@ -106,6 +125,17 @@ cv:
           - HPC job scripting
           - VS Code
           - Cursor
+          - AWS
+          - GCP
 
-    Reading Groups:
-      - bullet: "Scientific Machine Learning Reading Group, University of Delaware (Advisor: Dr. Ke Chen), 2025–Present. Weekly seminar with rotating student presentations of research literature; topics include Computational Optimal Transport (Peyré & Cuturi), Equivariant Neural Networks, and One-Shot Learning."
+    Certifications & Awards:
+      - label: Certifications
+        details: AWS Certified Machine Learning Engineer Associate (2024). Google TensorFlow Developer Certificate (2023).
+      - label: Awards
+        details: Tuition award, Mathematical Sciences, University of Delaware (2025). Department recognition for teaching an ML workshop, Sathyabama (2024).
+      - label: Programs
+        details: International Summer Program in Machine Learning & Deep Reinforcement Learning, UT Dallas (2022).
+
+    Seminars & Reading Groups:
+      - bullet: "**Weekly Lab Seminar, Scientific Machine Learning** · 2025 – Present. Applied Mathematics and Engineering Lab, University of Delaware, Newark, DE (advisor: Dr. Ke Chen). Presented work on classical PDE solvers with neural networks, generative AI in scientific ML, and papers on PDE inverse problems."
+      - bullet: "**Computational Optimal Transport Reading Seminar** · Summer 2026. University of Delaware, Newark, DE. Wrote [companion notes](https://khey17.github.io/sinkhorn-algorithm/) on entropic optimal transport, implemented Sinkhorn, checked the results against POT, and built an interactive demo."

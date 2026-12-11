@@ -5,7 +5,7 @@ on:
       - main
       - master
     paths:
-      - "_data/cv.yml"
+      # The PDF is compiled from LaTeX. Web CV edits only trigger the site deploy.
       - "assets/rendercv/resume.tex"
       - "assets/rendercv/design.yaml"
       - "assets/rendercv/locale.yaml"

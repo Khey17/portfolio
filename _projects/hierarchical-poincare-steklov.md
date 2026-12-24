@@ -15,6 +15,7 @@ We implemented the Hierarchical Poincaré–Steklov method in PyTorch as part of
 
 For the Helmholtz example below, we prescribed the values of a plane wave on the outer boundary and used HPS to recover the wave inside the rectangle. With 7 × 4 panels and a 21 × 21 Chebyshev grid on each panel, the maximum absolute error at the active grid points was 2.20 × 10⁻¹³.
 
-![Exact and computed Helmholtz plane waves with the pointwise error on the right]({{ '/assets/img/projects/hps-helmholtz.png' | relative_url }})
-
-_Figure 1. The exact solution, HPS solution, and pointwise error for a plane wave with wavenumber 3. The error has its own vertical scale._
+<figure style="max-width: 760px; margin: 1.5rem auto;">
+  <img src="{{ '/assets/img/projects/hps-helmholtz.png' | relative_url }}" alt="Exact and computed Helmholtz plane waves with the pointwise error on the right" style="display: block; width: 100%; height: auto;">
+  <figcaption style="margin-top: 0.75rem;"><strong>Figure 1.</strong> The exact solution, HPS solution, and pointwise error for a plane wave with wavenumber 3. The error has its own vertical scale.</figcaption>
+</figure>

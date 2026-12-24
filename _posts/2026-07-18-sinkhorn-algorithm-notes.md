@@ -5,7 +5,7 @@ date: 2026-07-09 10:00:00-0400
 description: "Working notes and demos on entropic optimal transport and Sinkhorn, from a Computational OT reading seminar."
 tags: optimal-transport sinkhorn
 categories: research
-published: true
+published: false
 thumbnail: assets/img/blog/sinkhorn/entropy_sharp_vs_blurry.png
 redirect: https://khey17.github.io/sinkhorn-algorithm/
 ---

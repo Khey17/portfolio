@@ -5,7 +5,7 @@ date: 2026-03-23 12:00:00-0400
 description: "A weekend with Amazon Bedrock, Elastic Cloud, and Terraform that turned into bugs in an official AWS sample and a PR back to the repo."
 tags: aws rag terraform bedrock
 categories: projects
-published: true
+published: false
 related_posts: false
 toc:
   sidebar: left

@@ -5,7 +5,7 @@ date: 2026-05-29 12:00:00-0400
 description: "A privacy layer in front of the LLM so a loan application can be evaluated without the model ever seeing your SSN."
 tags: software-engineering privacy llm fintech
 categories: projects
-published: true
+published: false
 related_posts: false
 mermaid:
   enabled: true

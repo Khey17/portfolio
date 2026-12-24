@@ -3,7 +3,7 @@ layout: page
 title: Sinkhorn Algorithm Notes
 description: Notes and demos on entropic optimal transport and the Sinkhorn algorithm.
 img: assets/img/projects/sinkhorn-cover.png
-importance: 1
+importance: 2
 category: research
 published: true
 github: https://github.com/Khey17/sinkhorn-algorithm

@@ -3,7 +3,7 @@ layout: page
 title: High Precision PINNs for Burgers Profiles
 description: Reproducing the Burgers blowup profile and testing how network design and sampling affect accuracy.
 img: assets/img/projects/burgers-pinns-cover.png
-importance: 3
+importance: 1
 category: research
 published: true
 github: https://github.com/Khey17/high_precision_pinns
